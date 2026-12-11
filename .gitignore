@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+/gbr_residual_histogram.png
+/gbr_actual_vs_predicted.png
+/model_comparison_summary.png
+/gbr_feature_importance.png
+/gbr_feature_importance.csv
+/sensitivity_biopolymer_dosage.png
+/sensitivity_curing_time.png
